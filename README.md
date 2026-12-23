@@ -16,7 +16,7 @@
 
 
 ## 📫 Connect
-- ✉️ Email: downdanwn22@gmail.com  
+- ✉️ Email: downdawn22@gmail.com  
 
 
 <p align="center">
