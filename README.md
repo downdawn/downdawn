@@ -8,28 +8,22 @@
   </picture>
 </a>
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/fastapi-practices/fastapi-best-architecture">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-1-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-1-light.svg">
-          <img alt="fastapi-best-architecture" src="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-1-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/downdawn/JSreverse">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-2-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-2-light.svg">
-          <img alt="JSreverse" src="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-2-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/fastapi-practices/fastapi-best-architecture">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-1-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-1-light.svg">
+      <img alt="fastapi-best-architecture" src="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-1-dark.svg" width="49.2%">
+    </picture>
+  </a>
+  <a href="https://github.com/downdawn/JSreverse">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-2-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-2-light.svg">
+      <img alt="JSreverse" src="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-2-dark.svg" width="49.2%">
+    </picture>
+  </a>
+</p>
 
 <a href="https://downdawn.github.io">
   <picture>
