@@ -1,24 +1,47 @@
-# 👋 Hey, I'm Dylan
+<div align="center">
 
-💡 An **Indie Developer** & **Full-Stack Engineer**.  
-🚀 I love turning ideas into functional systems.
+<a href="https://downdawn.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/dawn-island-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/dawn-island-light.svg">
+    <img alt="Dylan — Ever Dawn Xiamen Island" src="https://raw.githubusercontent.com/downdawn/downdawn/assets/dawn-island-dark.svg" width="100%">
+  </picture>
+</a>
 
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/fastapi-practices/fastapi-best-architecture">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-1-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-1-light.svg">
+          <img alt="fastapi-best-architecture" src="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-1-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/downdawn/JSreverse">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-2-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-2-light.svg">
+          <img alt="JSreverse" src="https://raw.githubusercontent.com/downdawn/downdawn/assets/project-2-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
-## 🧠 Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-000000?logo=openai&logoColor=white)
+<a href="https://downdawn.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/portal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/downdawn/downdawn/assets/portal-light.svg">
+    <img alt="Launch Ever Dawn Interactive Lab" src="https://raw.githubusercontent.com/downdawn/downdawn/assets/portal-dark.svg" width="100%">
+  </picture>
+</a>
 
+<br>
 
-## 📫 Connect
-- ✉️ Email: downdawn22@gmail.com  
+<sub>Python · Go · TypeScript · FastAPI · React · Docker · Redis · PostgreSQL · AI Agents</sub><br>
+<sub><a href="https://downdawn.github.io">Ever Dawn Lab</a> · <a href="mailto:downdawn22@gmail.com">downdawn22@gmail.com</a> · Xiamen, China</sub>
 
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Hey,+I'm+Dylan;Indie+Developer;Full-Stack+Engineer;E-commerce+%26+Crypto+Builder" />
-</p>
+</div>

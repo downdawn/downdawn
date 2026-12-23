@@ -1,0 +1,37 @@
+{
+  "username": "downdawn",
+  "displayName": "Dylan",
+  "tagline": "never down ever dawn",
+  "role": "Indie Developer & Full-Stack Engineer",
+  "bio": "Clean web systems, AI tooling & JS reverse.",
+  "email": "downdawn22@gmail.com",
+  "siteUrl": "https://downdawn.github.io",
+  "location": {
+    "name": "Xiamen",
+    "lat": 24.4798,
+    "lon": 118.0894,
+    "coordLabel": "24.48°N 118.09°E"
+  },
+  "featuredRepos": [
+    {
+      "repo": "fastapi-practices/fastapi-best-architecture",
+      "title": "fastapi-best-architecture",
+      "tag": "Architecture",
+      "summary": "Enterprise-grade FastAPI backend architecture with clean pseudo-three-tier design.",
+      "language": "Python",
+      "langColor": "#3572a5",
+      "icon": "layers",
+      "fallbackStars": 2650
+    },
+    {
+      "repo": "downdawn/JSreverse",
+      "title": "JSreverse",
+      "tag": "Reverse",
+      "summary": "Practical JavaScript reverse engineering, deobfuscation & web scraping handbook.",
+      "language": "JavaScript",
+      "langColor": "#f1e05a",
+      "icon": "bolt",
+      "fallbackStars": 338
+    }
+  ]
+}
