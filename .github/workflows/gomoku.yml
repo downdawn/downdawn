@@ -1,0 +1,64 @@
+name: Community Gomoku Move
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: gomoku-board-lock
+  cancel-in-progress: false
+
+jobs:
+  play-move:
+    if: startsWith(github.event.issue.title, 'gomoku:')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Process Gomoku move
+        id: move
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          GOMOKU_RESULT_FILE: /tmp/gomoku_result.json
+        run: node scripts/gomoku.mjs --move
+
+      - name: Commit updated board
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md gomoku/
+            git commit -m "chore(gomoku): ${{ github.event.issue.user.login }} -> ${{ github.event.issue.title }}"
+            git push origin main
+          fi
+
+      - name: Reply and close issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const res = JSON.parse(fs.readFileSync('/tmp/gomoku_result.json', 'utf8'));
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: res.message
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed',
+              state_reason: res.ok ? 'completed' : 'not_planned'
+            });
