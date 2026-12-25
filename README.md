@@ -51,11 +51,11 @@
 </td>
 <td width="33.3%" align="center" valign="top">
   <a href="https://downdawn.github.io/sheep/">
-    <img src="https://downdawn.github.io/games/covers/sheep.webp" alt="羊了个羊码农版" width="256" />
+    <img src="https://downdawn.github.io/games/covers/sheep.webp" alt="叠了个栈码农三消" width="256" />
   </a>
   <br />
   <br />
-  <a href="https://downdawn.github.io/sheep/"><b>🐑 羊了个羊 · 码农版</b></a>
+  <a href="https://downdawn.github.io/sheep/"><b>🌿 叠了个栈 · 码农三消</b></a>
   <br />
   <sub>三档真可解多层叠牌三消</sub>
 </td>
