@@ -19,35 +19,52 @@
 ## 📫 Connect
 
 - ✉️ Email: [downdawn22@gmail.com](mailto:downdawn22@gmail.com)
-- 🕹️ Playground: [downdawn.github.io](https://downdawn.github.io)
+- 🕹️ Playground: [downdawn.github.io/games](https://downdawn.github.io/games/)
 
 ---
 
 ## 🕹️ Browser Playground · 点开即玩
 
-纯静态网页小游戏，打开浏览器秒玩，无需登录：
+纯静态网页小游戏，全部本地运算、零登录零广告，点图秒玩：
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="33.3%" align="center" valign="top">
   <a href="https://downdawn.github.io/">
-    <img src="./assets/pelican-3d.png" alt="Pelican Ride 3D" width="380" />
+    <img src="./assets/pelican.webp" alt="Pelican Ride 3D" width="256" />
   </a>
   <br />
   <br />
-  <a href="https://downdawn.github.io/"><b>🚲 Pelican Ride 3D · 鹈鹕骑车</b></a>
+  <a href="https://downdawn.github.io/"><b>🚲 鹈鹕骑车 3D</b></a>
   <br />
-  <sub>纯代码 3D 海滨木栈道骑行，吃小鱼躲螃蟹、解锁装扮</sub>
+  <sub>纯代码 3D 海滨木栈道骑行</sub>
 </td>
-<td width="50%" align="center" valign="top">
-  <a href="https://downdawn.github.io/gomoku/">
-    <img src="./assets/gomoku-preview.png" alt="五子棋 Gomoku" width="380" />
+<td width="33.3%" align="center" valign="top">
+  <a href="https://downdawn.github.io/suika/">
+    <img src="./assets/suika.webp" alt="合成技术栈大西瓜" width="256" />
   </a>
   <br />
   <br />
-  <a href="https://downdawn.github.io/gomoku/"><b>⚫⚪ 五子棋 · Gomoku</b></a>
+  <a href="https://downdawn.github.io/suika/"><b>🍉 合成技术栈</b></a>
   <br />
-  <sub>15×15 实木棋盘，三档本地 AI 对弈 / 双人同屏秒下</sub>
+  <sub>HTML 一路合出 AI Agent</sub>
+</td>
+<td width="33.3%" align="center" valign="top">
+  <a href="https://downdawn.github.io/sheep/">
+    <img src="./assets/sheep.webp" alt="羊了个羊码农版" width="256" />
+  </a>
+  <br />
+  <br />
+  <a href="https://downdawn.github.io/sheep/"><b>🐑 羊了个羊 · 码农版</b></a>
+  <br />
+  <sub>三档真可解多层叠牌三消</sub>
 </td>
 </tr>
 </table>
+
+<p align="center">
+  🎮 <a href="https://downdawn.github.io/games/"><b>进入完整摸鱼游乐场（全部 6 款）→</b></a> &nbsp;·&nbsp;
+  还有 <a href="https://downdawn.github.io/gomoku/">⚫⚪ 实木五子棋</a> ·
+  <a href="https://downdawn.github.io/brick/">🧱 弹球打砖块</a> ·
+  <a href="https://downdawn.github.io/mines/">💣 无猜扫雷</a>
+</p>
