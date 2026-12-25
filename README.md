@@ -31,7 +31,7 @@
 <tr>
 <td width="33.3%" align="center" valign="top">
   <a href="https://downdawn.github.io/">
-    <img src="./assets/pelican.webp" alt="Pelican Ride 3D" width="256" />
+    <img src="https://downdawn.github.io/games/covers/pelican.webp" alt="Pelican Ride 3D" width="256" />
   </a>
   <br />
   <br />
@@ -41,7 +41,7 @@
 </td>
 <td width="33.3%" align="center" valign="top">
   <a href="https://downdawn.github.io/suika/">
-    <img src="./assets/suika.webp" alt="合成技术栈大西瓜" width="256" />
+    <img src="https://downdawn.github.io/games/covers/suika.webp" alt="合成技术栈大西瓜" width="256" />
   </a>
   <br />
   <br />
@@ -51,7 +51,7 @@
 </td>
 <td width="33.3%" align="center" valign="top">
   <a href="https://downdawn.github.io/sheep/">
-    <img src="./assets/sheep.webp" alt="羊了个羊码农版" width="256" />
+    <img src="https://downdawn.github.io/games/covers/sheep.webp" alt="羊了个羊码农版" width="256" />
   </a>
   <br />
   <br />
