@@ -65,6 +65,6 @@
 <p align="center">
   🎮 <a href="https://downdawn.github.io/games/"><b>进入完整摸鱼游乐场（全部 6 款）→</b></a> &nbsp;·&nbsp;
   还有 <a href="https://downdawn.github.io/gomoku/">⚫⚪ 实木五子棋</a> ·
-  <a href="https://downdawn.github.io/brick/">🧱 弹球打砖块</a> ·
+  <a href="https://downdawn.github.io/brick/">🧱 挡板打砖块</a> ·
   <a href="https://downdawn.github.io/mines/">💣 无猜扫雷</a>
 </p>
